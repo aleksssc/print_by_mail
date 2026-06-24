@@ -1,0 +1,72 @@
+2026-06-24 15:20:23,258 | INFO | SCRIPT INICIADO
+2026-06-24 15:20:23,974 | INFO | Token obtido (inicial)
+2026-06-24 15:20:23,974 | INFO | A obter emails...
+2026-06-24 15:20:24,582 | INFO | Emails encontrados: 0
+2026-06-24 15:20:24,582 | INFO | A aguardar 10s
+2026-06-24 15:20:34,584 | INFO | A obter emails...
+2026-06-24 15:20:34,832 | INFO | Emails encontrados: 0
+2026-06-24 15:20:34,832 | INFO | A aguardar 10s
+2026-06-24 15:20:44,848 | INFO | A obter emails...
+2026-06-24 15:20:44,973 | INFO | Emails encontrados: 1
+2026-06-24 15:20:45,204 | WARNING | [IGNORADO] Tipo inválido | image001.png | rivateiinfo@example.pt
+2026-06-24 15:20:45,207 | INFO | [ANEXO] PDF_TESTE.pdf | privateiinfo@example.pt
+2026-06-24 15:20:45,426 | INFO | A aguardar 10s
+2026-06-24 15:20:55,427 | INFO | A obter emails...
+2026-06-24 15:20:55,535 | INFO | Emails encontrados: 0
+2026-06-24 15:20:55,536 | INFO | A aguardar 10s
+2026-06-24 15:21:05,536 | INFO | A obter emails...
+2026-06-24 15:21:05,634 | INFO | Emails encontrados: 0
+2026-06-24 15:21:05,634 | INFO | A aguardar 10s
+2026-06-24 15:21:15,635 | INFO | A obter emails...
+2026-06-24 15:21:15,725 | INFO | Emails encontrados: 0
+2026-06-24 15:21:15,725 | INFO | A aguardar 10s
+2026-06-24 15:21:25,726 | INFO | A obter emails...
+2026-06-24 15:21:26,692 | INFO | Emails encontrados: 0
+2026-06-24 15:21:26,692 | INFO | A aguardar 10s
+2026-06-24 15:21:59,417 | INFO | SCRIPT INICIADO
+2026-06-24 15:22:00,127 | INFO | Token obtido (inicial)
+2026-06-24 15:22:00,128 | INFO | A obter emails...
+2026-06-24 15:22:00,611 | INFO | Emails encontrados: 0
+2026-06-24 15:22:00,612 | INFO | A aguardar 10s
+2026-06-24 15:22:10,612 | INFO | A obter emails...
+2026-06-24 15:22:10,709 | INFO | Emails encontrados: 0
+2026-06-24 15:22:10,710 | INFO | A aguardar 10s
+2026-06-24 15:22:20,713 | INFO | A obter emails...
+2026-06-24 15:22:20,833 | INFO | Emails encontrados: 0
+2026-06-24 15:22:20,834 | INFO | A aguardar 10s
+2026-06-24 15:22:30,911 | INFO | SCRIPT INICIADO
+2026-06-24 15:22:31,686 | INFO | Token obtido (inicial)
+2026-06-24 15:22:31,686 | INFO | A obter emails...
+2026-06-24 15:22:32,211 | INFO | Emails encontrados: 0
+2026-06-24 15:22:32,211 | INFO | A aguardar 10s
+2026-06-24 15:22:42,212 | INFO | A obter emails...
+2026-06-24 15:22:42,314 | INFO | Emails encontrados: 0
+2026-06-24 15:22:42,315 | INFO | A aguardar 10s
+2026-06-24 15:22:52,316 | INFO | A obter emails...
+2026-06-24 15:22:52,410 | INFO | Emails encontrados: 0
+2026-06-24 15:22:52,411 | INFO | A aguardar 10s
+2026-06-24 15:23:02,412 | INFO | A obter emails...
+2026-06-24 15:23:02,525 | INFO | Emails encontrados: 0
+2026-06-24 15:23:02,525 | INFO | A aguardar 10s
+2026-06-24 15:23:12,527 | INFO | A obter emails...
+2026-06-24 15:23:12,616 | INFO | Emails encontrados: 0
+2026-06-24 15:23:12,616 | INFO | A aguardar 10s
+2026-06-24 15:23:22,617 | INFO | A obter emails...
+2026-06-24 15:23:22,719 | INFO | Emails encontrados: 0
+2026-06-24 15:23:22,720 | INFO | A aguardar 10s
+2026-06-24 15:23:32,721 | INFO | A obter emails...
+2026-06-24 15:23:32,854 | INFO | Emails encontrados: 1
+2026-06-24 15:23:33,090 | WARNING | [IGNORADO] Tipo inválido | image001.png | rivateiinfo@example.pt
+2026-06-24 15:23:33,397 | INFO | A aguardar 10s
+2026-06-24 15:23:43,399 | INFO | A obter emails...
+2026-06-24 15:23:43,556 | INFO | Emails encontrados: 0
+2026-06-24 15:23:43,556 | INFO | A aguardar 10s
+2026-06-24 15:23:53,558 | INFO | A obter emails...
+2026-06-24 15:23:53,645 | INFO | Emails encontrados: 0
+2026-06-24 15:23:53,646 | INFO | A aguardar 10s
+2026-06-24 15:24:03,647 | INFO | A obter emails...
+2026-06-24 15:24:03,747 | INFO | Emails encontrados: 0
+2026-06-24 15:24:03,748 | INFO | A aguardar 10s
+2026-06-24 15:24:13,749 | INFO | A obter emails...
+2026-06-24 15:24:13,838 | INFO | Emails encontrados: 0
+2026-06-24 15:24:13,838 | INFO | A aguardar 10s

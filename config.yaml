@@ -1,0 +1,10 @@
+tenant_id: "azure private info"
+client_id: "azure private info"
+client_secret: "check README"
+
+email: "mail_to_print@example.pt"
+
+check_interval: 10
+
+whitelist:
+  example@gmail.com

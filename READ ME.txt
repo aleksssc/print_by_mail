@@ -1,0 +1,83 @@
+DEPENDÊNCIAS DO SCRIPT
+
+1. Python
+
+Instalar Python a partir do site oficial:
+https://www.python.org/downloads/
+
+Validar instalação:
+python --version
+
+Validar pip:
+python -m pip --version
+
+
+2. Bibliotecas Python obrigatórias
+
+Instalar dependências do script:
+python -m pip install msal requests pyyaml
+
+Função de cada módulo:
+- msal -> autenticação Microsoft (Azure / Entra ID / Microsoft Graph)
+- requests -> chamadas HTTP à API Microsoft Graph
+- pyyaml -> leitura do ficheiro config.yaml
+
+
+3. Software adicional obrigatório
+
+SumatraPDF
+Utilizado para impressão automatizada de ficheiros PDF.
+Deve estar instalado em:
+C:\Program Files\SumatraPDF\SumatraPDF.exe
+
+Microsoft Word
+Necessário caso o script processe documentos .docx
+
+Impressora configurada no Windows
+Deve estar instalada e definida corretamente no sistema
+
+
+4. Configuração do ficheiro config.yaml
+
+O script depende de um ficheiro de configuração com:
+- credenciais Azure
+- email principal
+- whitelist de remetentes
+- impressoras associadas
+
+
+5. Microsoft Entra ID (Azure AD)
+
+Foi criada uma aplicação com o nome:
+PrintByMail
+
+Localização:
+Microsoft Entra ID > Registos de aplicações
+
+Permissões necessárias no Microsoft Graph:
+- Mail.Read
+- Mail.ReadWrite
+
+Estas permissões são essenciais para:
+- Ler emails
+- Marcar emails como lidos
+- Processar anexos automaticamente
+
+
+6. Client Secret (IMPORTANTE)
+
+Localização:
+Certificados e segredos > Segredos do cliente
+
+Regras:
+- O Client Secret Value só é visível no momento da criação
+- O valor não volta a ser exibido depois e deve ser guardado imediatamente
+- O Secret ID não é necessário para o script
+- Apenas o Value é utilizado no config.yaml
+
+Validade:
+- O secret tem validade (normalmente 12 a 24 meses)
+- Quando expirar:
+  - Criar um novo secret
+  - Atualizar apenas o config.yaml (campo client_secret)
+  - Não é necessário alterar a aplicação
